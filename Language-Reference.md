@@ -4,7 +4,7 @@ This reference documents Zinc **as implemented** by the current `znc` compiler i
 
 Use these pages as the table of contents:
 - [[Types]]
-- [[Variables-and-is|Variables & `is`]]
+- [[Variables-and-is|Variables & is]]
 - [[Expressions-and-Operators|Expressions & Operators]]
 - [[Control Flow]]
 - [[Functions]]
