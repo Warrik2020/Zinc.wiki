@@ -24,3 +24,7 @@ Zinc is under active development. Some syntax parses but is not code-generated y
 
 - `src/` — compiler sources
 - `examples/` — sample Zinc programs
+
+## PS:
+Please keep in mind I am new to creating compilers, and creating programming languages!
+It wont be perfect, and a lot of what is specified here can change (and most likely will!)
