@@ -4,7 +4,7 @@ Zinc does not have a GC. Current ownership behavior is intentionally minimal and
 
 ## Dynamic locals (inferred bindings)
 
-If you omit a type (e.g. `v is 0;`), the local is currently treated as “dynamic”:
+If you omit a type (e.g. `v is 0;`), the local is currently treated as "dynamic":
 - It may be rebound to different types.
 - The compiler emits best-effort cleanup at **function exit** for owned heap values.
 
@@ -22,7 +22,7 @@ Aliasing pitfall:
 - Freeing an alias can double-free; freeing/overwriting the owner can leave dangling aliases.
 
 Practical guideline (today):
-- Prefer a single clear “owner” variable for each heap instance.
+- Prefer a single clear "owner" variable for each heap instance.
 - Call `free(...)` explicitly when you know you’re done, especially across complex control flow.
 
 Note:
