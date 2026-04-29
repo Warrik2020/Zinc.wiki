@@ -11,7 +11,7 @@
 - [[Language Tour]]
 - [[Language Reference]]
 - [[Types]]
-- [[Variables-and-is|Variables & `is`]]
+- [[Variables-and-is|Variables & is]]
 - [[Expressions-and-Operators|Expressions & Operators]]
 - [[Control Flow]]
 - [[Functions]]
