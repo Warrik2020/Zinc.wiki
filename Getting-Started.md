@@ -10,10 +10,18 @@ make rebuild
 
 The compiler binary is written to `./build/znc`.
 
+If you want to install it to `/usr/local/bin` run:
+
+```bash
+sudo make install
+```
+
+Then you can just run `znc`!
+
 ## Compile and run an example
 
 ```bash
-./build/znc examples/demo.zn --run
+znc examples/demo.zn --run
 ```
 
 By default, outputs go under `./build/` (assembly, object, and executable).
