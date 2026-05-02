@@ -11,6 +11,6 @@ Suggested reading order:
 - `examples/demo.zn` (bigger end-to-end demo)
 
 Related pages:
-- [[Language Tour]]
+- [[Language-Tour|Language Tour]]
 - [[Built-ins-and-Runtime|Built-ins & Runtime]]
 - [[Memory-and-Ownership|Memory & Ownership]]
