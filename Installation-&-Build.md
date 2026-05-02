@@ -3,9 +3,9 @@
 ## Requirements
 
 Zinc’s compiler builds via `make` (see `Makefile`). You’ll typically need:
-- A C/C++ toolchain
+- A C toolchain + linker (e.g. GCC or Clang)
 - `make`
-- An assembler/linker toolchain compatible with your platform (current backend targets x86-64 System V)
+- A working `cc` in your `PATH` (used by `znc` for linking)
 
 ## Build commands
 
@@ -17,10 +17,16 @@ make all       # build
 Output:
 - `./build/znc`
 
-## Verifying your build
+## Installing the new build
 
 ```bash
-./build/znc examples/example1_hello.zn --run
+make install
+```
+
+## Testing your build
+
+```bash
+make test
 ```
 
 If something fails, see [[FAQ-and-Troubleshooting|FAQ & Troubleshooting]].
