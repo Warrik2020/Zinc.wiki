@@ -9,10 +9,10 @@ This wiki documents:
 
 ## Quick links
 
-- [[Getting Started]]
-- [[Compiler CLI (znc)]]
-- [[Language Tour]]
-- [[Language Reference]]
+- [[Getting-Started|Getting Started]]
+- [[Compiler-CLI-(znc)|Compiler CLI (znc)]]
+- [[Language-Tour|Language Tour]]
+- [[Language-Reference|Language Reference]]
 - [[Built-ins-and-Runtime|Built-ins & Runtime]]
 - [[Limitations-and-Roadmap|Limitations & Roadmap]]
 
@@ -24,7 +24,3 @@ Zinc is under active development. Some syntax parses but is not code-generated y
 
 - `src/` — compiler sources
 - `examples/` — sample Zinc programs
-
-## PS:
-Please keep in mind I am new to creating compilers, and creating programming languages!
-It wont be perfect, and a lot of what is specified here can change (and most likely will!)
