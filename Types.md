@@ -8,6 +8,7 @@ int, float, string, bool, char, void
 
 Notes:
 - `float` is parsed/typechecked, but floating-point codegen is currently limited.
+- `void` is intended for “no return value” functions.
 
 ## Pointer types
 
