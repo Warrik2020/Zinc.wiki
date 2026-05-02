@@ -13,6 +13,9 @@ Current cleanup rules (high level):
 - String literals are treated as static and are never freed.
 - Assigning dynamic string to dynamic string (`b is a;`) duplicates (`strdup`) to avoid double-free.
 
+Practical guideline (today):
+- If a value came from an allocator-like built-in (`txtin()`, `ClassName()`, `copy(...)`), assume it is heap-backed and plan where it gets freed.
+
 ## Class instances
 
 `ClassName()` returns a heap allocation. When stored in a dynamic local, it is treated as owned and freed at function exit (unless freed manually).
@@ -24,6 +27,3 @@ Aliasing pitfall:
 Practical guideline (today):
 - Prefer a single clear "owner" variable for each heap instance.
 - Call `free(...)` explicitly when you know you’re done, especially across complex control flow.
-
-Note:
-The compiler will try to find the last time a variable (not class!) is used, and free it.
