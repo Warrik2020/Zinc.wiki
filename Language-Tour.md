@@ -1,6 +1,6 @@
 # Language Tour
 
-This page is a quick “show me the language” walkthrough. For full details, see [[Language Reference]].
+This page is a quick "show me the language" walkthrough. For full details, see [[Language-Reference|Language Reference]].
 
 ## Hello world
 
