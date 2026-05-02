@@ -21,7 +21,5 @@ func int add(int a, int b) {
 `main` is treated as the entry point when present.
 
 `argc`/`argv` are supported:
-- `argc` is the argument count
-- `argv[i]` loads the i-th argument as a `string`
-they should be defined as `int argc` and `char *argv[]` in the parameters.
-
+- `int argc` is the argument count
+- `char *argv[]` is accepted; indexing (`argv[i]`) yields the i-th argument as a `string`
