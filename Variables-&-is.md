@@ -6,6 +6,7 @@ Zinc uses **one operator** for both first-time binding and reassignment: `is`.
 func int main() {
     x is 10;
     x is x + 1;
+    txtout(x);
     out(0);
 }
 ```
