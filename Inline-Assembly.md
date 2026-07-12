@@ -4,8 +4,10 @@ Zinc supports a raw inline assembly escape hatch:
 
 ```zinc
 asm {
+    .intel_syntax noprefix
     mov eax, 1
     add eax, 2
+    .att_syntax prefix
 }
 ```
 
