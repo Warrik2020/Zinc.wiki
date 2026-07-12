@@ -12,6 +12,7 @@
 - [[Language-Reference|Language Reference]]
 - [[Types]]
 - [[Variables-and-is|Variables & is]]
+- [[Arrays]]
 - [[Expressions-and-Operators|Expressions & Operators]]
 - [[Control-Flow|Control Flow]]
 - [[Functions]]

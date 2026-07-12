@@ -13,6 +13,7 @@ This wiki documents:
 - [[Compiler-CLI-(znc)|Compiler CLI (znc)]]
 - [[Language-Tour|Language Tour]]
 - [[Language-Reference|Language Reference]]
+- [[Arrays]]
 - [[Built-ins-and-Runtime|Built-ins & Runtime]]
 - [[Classes-&-Methods|Classes & Methods]]
 - [[Enums-&-Match|Enums & Match]]

@@ -3,7 +3,7 @@
 Basic usage:
 
 ```bash
-znc <file.zn> [--compile] [--emit-asm] [-S out.s] [-o out] [--dump-tokens] [--debug]
+znc <file.zn> [--compile] [--emit-asm] [-S out.s] [-o out] [--dump-tokens] [--bitness=16|32|64] [--compile-for=ELF|x86-64] [-PIE] [--debug]
 ```
 
 ## Options (current)
@@ -14,6 +14,9 @@ znc <file.zn> [--compile] [--emit-asm] [-S out.s] [-o out] [--dump-tokens] [--de
   - If `<out>` is an existing directory, `znc` writes the executable as `<out>/<input_stem>` (common usage in this repo: `-o build`)
 - `-S <out>.s`: write assembly to `<out>.s` and exit
 - `--emit-asm`: write assembly to the default location (`build/znc_zn_out.s`) and exit
+- `--bitness=<16|32|64>`: target bitness (default `64`). `16` supports assembly output only (`-S`/`--emit-asm`); `32` links with `cc -m32`; `64` is native.
+- `--compile-for=<ELF|x86-64>`: output kind. `ELF` (default) links a normal executable; `x86-64` links an ELF then extracts a raw flat binary (requires `--bitness=64`).
+- `-PIE`: link with `-fPIE` (position-independent executable).
 - `--debug`: enable debug prints during compilation
 - `--debug-driver`: enable driver-level debug prints (used when developing `znc`)
 - `--backend=zn`: accepted for older scripts; currently a no-op

@@ -10,7 +10,10 @@ Suggested reading order:
 - `examples/example6_pointers.zn`
 - `examples/demo.zn` (bigger end-to-end demo)
 
+Array usage is demonstrated in `test_array.zn` at the repo root (covers literals, indexing, and element assignment). See [[Arrays]] for the syntax reference.
+
 Related pages:
 - [[Language-Tour|Language Tour]]
+- [[Arrays]]
 - [[Built-ins-and-Runtime|Built-ins & Runtime]]
 - [[Memory-and-Ownership|Memory & Ownership]]

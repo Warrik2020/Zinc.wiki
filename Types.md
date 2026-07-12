@@ -24,6 +24,17 @@ Pointer types are written with `*` after the base type:
 int* p is nullptr;
 ```
 
+## Array types
+
+Arrays are heap-allocated blocks of `int` values, written with the `[size]{...}` literal syntax. An `int` variable can hold an array:
+
+```zinc
+int a is [3]{1, 2, 3};
+```
+
+See [[Arrays]] for the full reference (literals, indexing, and element assignment).
+
 See also:
 - [[Pointers]]
+- [[Arrays]]
 - [[Memory-and-Ownership|Memory & Ownership]]

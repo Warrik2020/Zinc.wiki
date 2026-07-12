@@ -90,6 +90,21 @@ func int main() {
 }
 ```
 
+## Arrays
+
+```zinc
+func int main() {
+    int a is [3]{10, 20, 30};   # heap array of 3 ints
+    a[1] is 99;                  # element assignment
+    for (int i is 0; i < 3; i is i + 1) {
+        txtout(a[i]);            # 10 99 30
+    }
+    out(0);
+}
+```
+
+See [[Arrays]] for the full array reference.
+
 Next:
 - [[Built-ins-and-Runtime|Built-ins & Runtime]]
 - [[Memory-and-Ownership|Memory & Ownership]]

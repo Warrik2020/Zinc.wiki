@@ -6,6 +6,14 @@
 +  -  *  /  %
 ```
 
+## Bitwise (integers)
+
+```text
+|  ^  &
+```
+
+These are fully code-generated for integer operands.
+
 ## Comparisons
 
 ```text
@@ -21,5 +29,6 @@
 ## Operator precedence
 
 Status notes (current compiler):
-- Bitwise ops, shifts, and casts may parse but are not fully code-generated yet.
+- Shift operators (`<<`, `>>`) and casts parse but are not yet code-generated.
+- Bitwise `|`, `^`, `&` are implemented for integers.
 
