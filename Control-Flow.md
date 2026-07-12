@@ -24,9 +24,16 @@ for (int i is 0; i < 5; i is i + 1) { }
 
 Supported in loops.
 
-## Not fully implemented
+## `match`
 
-- `do { } while (...)` is parsed but not code-generated yet.
-- `switch` is parsed but not code-generated yet.
+```zinc
+match value {
+    case 1 { txtout("one"); }
+    case 2 { txtout("two"); }
+    default { txtout("other"); }
+}
+```
+
+See [[Enums-&-Match|Enums & Match]] for more detail.
 
 See [[Limitations-and-Roadmap|Limitations & Roadmap]].

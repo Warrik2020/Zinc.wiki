@@ -11,6 +11,17 @@ class Counter {
 }
 ```
 
+## Structs
+
+`struct` uses the same storage and construction model as `class`, but it does not allow methods:
+
+```zinc
+struct Point {
+    int x;
+    int y;
+}
+```
+
 ## Instances and fields
 
 ```zinc

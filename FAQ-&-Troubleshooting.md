@@ -2,7 +2,7 @@
 
 ## "It parses but doesn’t work"
 
-Some syntax is accepted by the lexer/parser but isn’t code-generated yet (notably `switch` and `do { } while`). See [[Limitations-and-Roadmap|Limitations & Roadmap]].
+Some syntax is still only partially implemented. Check [[Limitations-and-Roadmap|Limitations & Roadmap]] for the current list.
 
 ## "Why does `is` work for both declare and assign?"
 
@@ -17,3 +17,5 @@ If you allocated something on the heap (typically from `txtin()`, `ClassName()`,
 If `make rebuild` fails:
 - Check you have a working toolchain installed
 - Share the error output and your OS/toolchain versions in an issue
+
+If you see a codegen error, the compiler should print the file, line, and a caret pointing at the failing token. If that does not happen, file a bug with the exact command and source snippet.

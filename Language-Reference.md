@@ -10,5 +10,6 @@ Use these pages as the table of contents:
 - [[Functions]]
 - [[Pointers]]
 - [[Classes-and-Methods|Classes & Methods]]
+- [[Enums-&-Match|Enums & Match]]
 - [[Imports-(Multi-file)|Imports (Multi-file)]]
 - [[Inline-Assembly|Inline Assembly]]

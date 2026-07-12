@@ -17,7 +17,7 @@ Zinc ships with a small set of built-ins implemented by the compiler/runtime.
 
 ## Memory
 
-- `free(ptr)`: frees heap allocations created by `txtin()`, `ClassName()`, or `copy(...)`
-- `copy(x)`: copies strings and class instances (heap alloc); scalars are value-copied
+- `free(ptr)`: frees heap allocations created by `txtin()`, `ClassName()`, `StructName()`, or `copy(...)`
+- `copy(x)`: copies strings and heap-allocated instances; scalars are value-copied
 
 See [[Memory-and-Ownership|Memory & Ownership]] for ownership rules and pitfalls.

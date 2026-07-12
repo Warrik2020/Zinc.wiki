@@ -14,11 +14,13 @@ This wiki documents:
 - [[Language-Tour|Language Tour]]
 - [[Language-Reference|Language Reference]]
 - [[Built-ins-and-Runtime|Built-ins & Runtime]]
+- [[Classes-&-Methods|Classes & Methods]]
+- [[Enums-&-Match|Enums & Match]]
 - [[Limitations-and-Roadmap|Limitations & Roadmap]]
 
 ## Status (important)
 
-Zinc is under active development. Some syntax parses but is not code-generated yet (notably `switch` and `do { } while`). See [[Limitations-and-Roadmap|Limitations & Roadmap]].
+Zinc is under active development, but the core surface now includes functions, classes, structs, enums, `match`, pointers, and the standard control-flow forms. See [[Limitations-and-Roadmap|Limitations & Roadmap]] for the remaining gaps.
 
 ## Repo layout
 

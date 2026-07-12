@@ -52,6 +52,44 @@ func int main() {
 }
 ```
 
+## Structs
+
+`struct` uses the same instance model as `class`, but without methods:
+
+```zinc
+struct Point {
+    int x;
+    int y;
+}
+
+func int main() {
+    p is Point();
+    p->x is 1;
+    p->y is 2;
+    txtout(p->x + p->y);
+    free(p);
+    out(0);
+}
+```
+
+## Enums and `match`
+
+```zinc
+enum Color { Red; Green; Blue; }
+
+func int main() {
+    c is Color.Green;
+
+    match c {
+        case Color.Red { txtout("red"); }
+        case Color.Green { txtout("green"); }
+        default { txtout("other"); }
+    }
+
+    out(0);
+}
+```
+
 Next:
 - [[Built-ins-and-Runtime|Built-ins & Runtime]]
 - [[Memory-and-Ownership|Memory & Ownership]]
