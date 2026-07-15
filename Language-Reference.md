@@ -13,4 +13,6 @@ Use these pages as the table of contents:
 - [[Classes-and-Methods|Classes & Methods]]
 - [[Enums-&-Match|Enums & Match]]
 - [[Imports-(Multi-file)|Imports (Multi-file)]]
+- [[Built-ins-and-Runtime|Built-ins & Runtime]]
+- [[Memory-and-Ownership|Memory & Ownership]]
 - [[Inline-Assembly|Inline Assembly]]

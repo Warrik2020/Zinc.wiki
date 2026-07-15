@@ -21,7 +21,7 @@ This wiki documents:
 
 ## Status (important)
 
-Zinc is under active development, but the core surface now includes functions, classes, structs, enums, `match`, pointers, and the standard control-flow forms. See [[Limitations-and-Roadmap|Limitations & Roadmap]] for the remaining gaps.
+Zinc is under active development, but the core surface now includes functions, classes, structs, enums, `match`, pointers, arrays, imports, inline assembly, and the standard control-flow forms. See [[Limitations-and-Roadmap|Limitations & Roadmap]] for the remaining gaps.
 
 ## Repo layout
 

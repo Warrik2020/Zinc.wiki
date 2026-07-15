@@ -5,7 +5,7 @@ Zinc ships with a small set of built-ins implemented by the compiler/runtime.
 ## Output
 
 - `txtout(...)`: prints each argument, then a newline
-- `txtout_nl(...)`: prints each argument without the trailing newline
+- `txtout_nl()`: prints a newline (no arguments)
 
 ## Input
 

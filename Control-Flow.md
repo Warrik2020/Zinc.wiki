@@ -34,6 +34,4 @@ match value {
 }
 ```
 
-See [[Enums-&-Match|Enums & Match]] for more detail.
-
-See [[Limitations-and-Roadmap|Limitations & Roadmap]].
+`match` works with both enum values and integer literals. See [[Enums-&-Match|Enums & Match]] for more detail.

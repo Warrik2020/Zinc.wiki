@@ -105,6 +105,19 @@ func int main() {
 
 See [[Arrays]] for the full array reference.
 
+## Imports (Multi-file)
+
+```zinc
+import("utils.zn");
+
+func int main() {
+    helper();
+    out(0);
+}
+```
+
+See [[Imports-(Multi-file)|Imports (Multi-file)]] for details.
+
 Next:
 - [[Built-ins-and-Runtime|Built-ins & Runtime]]
 - [[Memory-and-Ownership|Memory & Ownership]]
