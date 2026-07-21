@@ -14,6 +14,7 @@ This page tracks what’s implemented end-to-end vs. parsed-only features.
 - Built-ins: `txtout`, `txtout_nl`, `txtin`, `out`, `free`, `copy`
 - Classes and structs with fields + methods (`ClassName()`, `obj->field`, `obj.method(...)`, `Class.method(...)`)
 - Enums and `match` with `case` and `default`
+- Type aliases with `typedef`
 - Header imports (`import("path");` top-of-file) with circular dependency detection
 - Inline `asm { ... }`
 - Cross-compilation targets via `--bitness=16|32|64` and `--compile-for=ELF|x86-64`
@@ -30,6 +31,7 @@ This page tracks what’s implemented end-to-end vs. parsed-only features.
 - Floats (parsed/typechecked, but no real floating-point backend yet)
 - `try`/`catch`/`throw` (parsed only, no runtime exceptions yet)
 - Full user-defined type checking for functions and methods
+- `typedef` aliases are currently simple top-level aliases, not C-style declarators
 - Arrays are not yet type-checked by the separate `typecheck.zn` pass (they are handled directly by the code generator)
 - `module()` directive is parsed and enforced (must appear before imports), but has no other effect
 

@@ -16,6 +16,20 @@ Notes:
 - `enum` names are first-class scalar types whose values codegen as integers.
 - `EnumName.VariantName` produces the integer value of the variant.
 
+## Type aliases
+
+Use `typedef` to give an existing type a new name:
+
+```zinc
+typedef int MyInt;
+MyInt x is 1;
+```
+
+Notes:
+- Aliases are resolved as normal type names wherever the compiler already accepts a type name.
+- The aliased type must already be known when the `typedef` is declared.
+- The current syntax is `typedef <existing type> <Name>;`.
+
 ## Pointer types
 
 Pointer types are written with `*` after the base type:
